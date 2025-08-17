@@ -17,7 +17,7 @@ do i < n →
     enemy.add(new Enemy(xInicial, yInicial))
 od
 ```
-
+```
 ## Balas Jugador (Colas)
 
 **Original (Java)**
@@ -43,6 +43,7 @@ od
 
 encolar(balasJugador, nuevaBala(player.x, player.y))
 ```
+````
 ## Balas Enemigas (Colas)
 
 **Original (Java)**
