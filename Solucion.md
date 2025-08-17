@@ -17,6 +17,10 @@ do i < n →
     enemy.add(new Enemy(xInicial, yInicial))
 od
 
+## Balas Jugador (Colas)
+
+**Original (Java)**
+```java
 Iterator<Bala> itJugador = balasJugador.iterator();
 while (itJugador.hasNext()) {
     Bala b = itJugador.next();
@@ -38,6 +42,10 @@ od
 
 encolar(balasJugador, nuevaBala(player.x, player.y))
 
+## Balas Enemigas (Colas)
+
+**Original (Java)**
+```java
 Iterator<Bala> itEnemy = balasEnemy.iterator();
 while (itEnemy.hasNext()) {
     Bala b = itEnemy.next();
@@ -58,6 +66,10 @@ od
 
 encolar(balasEnemigas, nuevaBala(enemigo.x, enemigo.y))
 
+## Sistema de vidas (Variables)
+
+**Original (Java)**
+```java
 vidas = 3;
 Iterator<Bala> itEnemy2 = balasEnemy.iterator();
 while (itEnemy2.hasNext()) {
@@ -91,6 +103,10 @@ if vidas <= 0 →
     GameOver := true
 fi
 
+## Colisiones (Colas)
+
+**Original (Java)**
+```java
 Iterator<Bala> itJugador = balasJugador.iterator();
 while (itJugador.hasNext()) {
     Bala b = itJugador.next();
