@@ -1,4 +1,5 @@
 ### PROCESSING
+**Descargar processing, descargar una imagen de nave que quieras y llamarla Galaga-Transparent-PNG, debe ser un PNG**
 ```java
 PImage naveImg;
 float naveX, naveY;
