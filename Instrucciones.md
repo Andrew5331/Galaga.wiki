@@ -1,4 +1,4 @@
-### Java
+### PROCESSING
 ```java
 PImage naveImg;
 float naveX, naveY;
