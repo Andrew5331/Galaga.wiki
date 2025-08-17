@@ -16,6 +16,7 @@ enemy.clear();
 do i < n →
     enemy.add(new Enemy(xInicial, yInicial))
 od
+```
 
 ## Balas Jugador (Colas)
 
@@ -41,7 +42,7 @@ do each bala in balasJugador →
 od
 
 encolar(balasJugador, nuevaBala(player.x, player.y))
-
+```
 ## Balas Enemigas (Colas)
 
 **Original (Java)**
@@ -65,7 +66,7 @@ do each b in balasEnemigas →
 od
 
 encolar(balasEnemigas, nuevaBala(enemigo.x, enemigo.y))
-
+```
 ## Sistema de vidas (Variables)
 
 **Original (Java)**
@@ -102,7 +103,7 @@ if vidas <= 0 →
 [] enemigoSigueVivo ∧ PasaBorde →
     GameOver := true
 fi
-
+```
 ## Colisiones (Colas)
 
 **Original (Java)**
@@ -154,3 +155,4 @@ do each b in balasEnemigas →
            break
     fi
 od
+```
