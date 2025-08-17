@@ -10,6 +10,7 @@ for (int i = 0; i < n; i++) {
     enemy.add(new Enemy(xInicial, yInicial));
 }
 
+```GCL
 ArrayList<Enemy> enemy;
 enemy.clear();
 
@@ -33,6 +34,7 @@ while (itJugador.hasNext()) {
 }
 balasJugador.offer(new Bala(player.x, player.y));
 
+```GCL
 do each bala in balasJugador →
     bala.y := bala.y - 20;
     dibujar(bala);
@@ -58,6 +60,8 @@ while (itEnemy.hasNext()) {
     }
 }
 balasEnemy.offer(new Bala(enemy.x, enemy.y));
+
+```GCL
 do each b in balasEnemigas →
     b.y := b.y + 8;
     dibujar(b);
@@ -90,6 +94,7 @@ if (enemigoSigueVivo && PasaBorde) {
     GameOver = true;
 }
 
+```GCL
 vidas := 3;
 
 do each b in balasEnemigas →
@@ -135,6 +140,7 @@ while (itEnemy.hasNext()) {
     }
 }
 
+```GCL
 -- Colisiones de balas del jugador contra enemigos
 do each b in balasJugador →
     do each e in enemigos →
