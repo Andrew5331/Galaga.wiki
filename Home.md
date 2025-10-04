@@ -18,3 +18,4 @@ Desarrollar una solución computacional que:
 - [[Estructuras]]
 - [[Complejidad]]
 - [[Instrucciones]]
+- [[Algoritmo (nuevo)]]
