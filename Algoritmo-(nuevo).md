@@ -9,7 +9,7 @@ En el videojuego **GALAGA**, este algoritmo controla el comportamiento de los en
 
 ---
 
-## Complejidad
+## 🧮Complejidad
 
 - Tiempo → **O(1)** (evaluación constante de transiciones)
 - Espacio → **O(n·m)**  
@@ -18,7 +18,7 @@ En el videojuego **GALAGA**, este algoritmo controla el comportamiento de los en
 
 ---
 
-## Clasificación del algoritmo
+## 🧠 Clasificación del algoritmo
 
 - En teoría de autómatas → **Autómata Finito Determinista (AFD)**
 - En algoritmos → **Control por estados / Máquina de estados finitos**
@@ -27,7 +27,7 @@ En el videojuego **GALAGA**, este algoritmo controla el comportamiento de los en
 
 ---
 
-## Aplicación en el proyecto
+## 🎮 Aplicación en el proyecto
 
 El AFD controla la lógica de **movimiento y ataque de los enemigos**.  
 Cada enemigo pasa por tres estados principales:
@@ -46,7 +46,7 @@ El AFD ordena los patrones de ataque, generando comportamientos coordinados y di
 
 ---
 
-## Pseudocódigo
+## 🧪 Pseudocódigo
 
 ```python
 Estado = "FORMACION"
@@ -73,7 +73,7 @@ while juego_activo:
 
 ---
 
-## Entradas y Salidas
+## 🔄 Entradas y Salidas
 
 - **Entrada:**  
   - Generación aleatoria de ataque  
@@ -86,7 +86,7 @@ while juego_activo:
 
 ---
 
-## Diagrama de Estados (Mermaid.js)
+## 🔄 Diagrama de Estados (Mermaid.js)
 
 ```mermaid
 stateDiagram-v2
