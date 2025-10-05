@@ -1,5 +1,5 @@
 
-````markdown
+
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
 ---
