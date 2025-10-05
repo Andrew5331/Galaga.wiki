@@ -1,5 +1,3 @@
-
-
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
 ---
@@ -8,8 +6,8 @@
 
 **Nombre:** Autómata Finito Determinista (AFD)
 
-Un **autómata finito** es un modelo matemático usado en computación para representar sistemas que cambian de estado según entradas o eventos.  
-En el videojuego **GALAGA**, este algoritmo **controla el comportamiento de los enemigos (naves alienígenas)**, gestionando sus transiciones entre los estados de **Formación**, **Atacando**, **Regresando** y **Muerto**, evitando comportamientos aleatorios descontrolados.
+Un **autómata finito determinista (AFD)** es un modelo matemático utilizado en computación para representar sistemas que cambian de estado de manera controlada según entradas o eventos definidos.  
+En el videojuego **GALAGA**, este algoritmo **controla el comportamiento de los enemigos (naves alienígenas)**, gestionando sus transiciones entre los estados de **Formación**, **Atacando**, **Regresando** y **Muerto**, evitando comportamientos caóticos o aleatorios.
 
 ---
 
@@ -22,12 +20,20 @@ En el videojuego **GALAGA**, este algoritmo **controla el comportamiento de los 
 
 ---
 
-## 🧠 Clasificación del algoritmo
+## 🧠 Clasificación y utilidad
 
 - **Tipo de algoritmo:** Máquina de estados finitos / Control por estados  
 - **Naturaleza:** Cualitativo (describe reglas lógicas, no cálculos numéricos)  
 - **Dominio teórico:** Teoría de autómatas  
 - **Aplicación:** Computacional (IA en videojuegos, sistemas dinámicos, robots)
+
+**Uso general:**  
+El AFD sirve para modelar sistemas con comportamientos dinámicos donde las acciones dependen del estado actual.  
+Ejemplos de uso:  
+- IA de enemigos en videojuegos  
+- Flujos de pantallas o menús  
+- Control de robots  
+- Sistemas de autenticación (login → sesión → logout)
 
 ---
 
@@ -60,7 +66,7 @@ De esta forma, los enemigos siguen patrones lógicos de movimiento y reacción, 
 
 ---
 
-## 💻 Pseudocódigo
+## 💻 Pseudocódigo (POC)
 
 ```python
 Estado = "FORMACION"
@@ -94,8 +100,7 @@ while juego_activo:
     elif Estado == "MUERTO":
         reproducir_animacion_explosion()
         eliminar_enemigo()
-        break
-````
+        break````
 
 ---
 
