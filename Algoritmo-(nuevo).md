@@ -147,27 +147,6 @@ o “Cualquier estado” → “Muerto”</p>
 <p>El <strong>Autómata Finito Determinista (AFD)</strong> permite representar de forma estructurada el comportamiento de los enemigos en <em>GALAGA</em>, brindando una IA controlada, coherente y sin aleatoriedad caótica.<br>
 Este enfoque mejora la jugabilidad, la previsibilidad de los ataques y la estabilidad general del sistema.</p>
 <hr>
-<h2>📂 Navegación Wiki</h2>
-<ul>
-<li>
-<p>[[Problema]]</p>
-</li>
-<li>
-<p>[[Solucion]]</p>
-</li>
-<li>
-<p>[[Estructuras]]</p>
-</li>
-<li>
-<p>[[Complejidad]]</p>
-</li>
-<li>
-<p>[[Instrucciones]]</p>
-</li>
-<li>
-<p>[[Algoritmo]]</p>
-</li>
-</ul>
-<hr>
+
 </body>
 </html>
