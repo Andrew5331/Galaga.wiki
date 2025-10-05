@@ -86,19 +86,22 @@ while juego_activo:
 </li>
 </ul>
 <hr>
-<h2>🧭 Diagrama de Estados (Mermaid.js)</h2>
-<pre><code class="language-mermaid">stateDiagram-v2
-    [*] --&gt; FORMACION
-    FORMACION --&gt; ATACANDO: probabilidad_aleatoria &gt; 0.95
-    ATACANDO --&gt; REGRESANDO: recorrido_completado
-    REGRESANDO --&gt; FORMACION: posicion_inicial_alcanzada
+## 🧭 Diagrama de Estados (Mermaid.js)
+
+```mermaid
+stateDiagram-v2
+    [*] --> FORMACION
+    FORMACION --> ATACANDO: probabilidad_aleatoria > 0.95
+    ATACANDO --> REGRESANDO: recorrido_completado
+    REGRESANDO --> FORMACION: posicion_inicial_alcanzada
 
     %% Evento de muerte del enemigo
-    FORMACION --&gt; MUERTO: impacto_jugador
-    ATACANDO --&gt; MUERTO: impacto_jugador
-    REGRESANDO --&gt; MUERTO: impacto_jugador
+    FORMACION --> MUERTO: impacto_jugador
+    ATACANDO --> MUERTO: impacto_jugador
+    REGRESANDO --> MUERTO: impacto_jugador
 
-    MUERTO --&gt; [*]: eliminado_del_juego
+    MUERTO --> [*]: eliminado_del_juego
+
 </code></pre>
 <hr>
 <h2>✅ Conclusión</h2>
