@@ -99,6 +99,7 @@ while juego_activo:
     REGRESANDO --&gt; MUERTO: impacto_jugador
 
     MUERTO --&gt; [*]: eliminado_del_juego
+<h2>
 </code></pre>
 <hr>
 <h1>
