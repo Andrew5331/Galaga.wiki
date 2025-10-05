@@ -1,4 +1,4 @@
-````markdown
+
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
 ---
@@ -101,7 +101,8 @@ while juego_activo:
     elif Estado == "MUERTO":
         reproducir_animacion_explosion()
         eliminar_enemigo()
-        break````
+        break
+````
 
 ---
 
