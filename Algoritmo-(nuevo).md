@@ -87,13 +87,7 @@ while juego_activo:
 </ul>
 <hr>
 <h2>
-<script type="module">
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({ startOnLoad: true });
-</script>
-
-<!-- Diagrama de estados del AFD -->
-<div class="mermaid">
+🧭 Diagrama de Estados (Mermaid.js)
 stateDiagram-v2
     [*] --> FORMACION
     FORMACION --> ATACANDO: probabilidad_aleatoria > 0.95
