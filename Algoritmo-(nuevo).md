@@ -61,3 +61,6 @@ while juego_activo:
         reproducir_animacion_explosion()
         eliminar_enemigo()
         break
+---
+
+
