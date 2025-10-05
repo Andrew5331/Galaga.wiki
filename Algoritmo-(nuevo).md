@@ -62,28 +62,10 @@ while juego_activo:
         eliminar_enemigo()
         break
 ---
-🔄 Entradas y Salidas
-Entradas:
 
-Generación aleatoria de ataque
+## 🧭 Diagrama de Estados (Mermaid.js)
 
-Fin del recorrido
-
-Retorno a la posición inicial
-
-Impacto del jugador
-
-Salidas:
-
-Cambio de estado del enemigo:
-
-Formación → Atacando → Regresando → Formación
-
-Cualquier estado → Muerto
-
-🧭 Diagrama de Estados (Mermaid.js)
-mermaid
-Copiar código
+```mermaid
 stateDiagram-v2
     [*] --> FORMACION
     FORMACION --> ATACANDO: probabilidad_aleatoria > 0.95
@@ -96,6 +78,3 @@ stateDiagram-v2
     REGRESANDO --> MUERTO: impacto_jugador
 
     MUERTO --> [*]: eliminado_del_juego
-✅ Conclusión
-El Autómata Finito Determinista (AFD) estructura el comportamiento de los enemigos de manera controlada, eficiente y predecible.
-Gracias a su naturaleza determinista, evita comportamientos aleatorios y mejora la coherencia del sistema, fortaleciendo la jugabilidad y estabilidad del videojuego.
