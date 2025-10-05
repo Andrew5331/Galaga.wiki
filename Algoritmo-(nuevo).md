@@ -115,7 +115,7 @@ while juego_activo:
   o “Cualquier estado” → “Muerto”
 
 ---
-````markdown
+
 ## 🧩 Diagrama de Estados (Mermaid.js)
 
 ```mermaid
@@ -133,7 +133,7 @@ stateDiagram-v2
 
     MUERTO --> [*]: eliminado_del_juego
 ```
-````
+
 ---
 
 ## ✅ Conclusión
