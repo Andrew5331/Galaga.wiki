@@ -86,7 +86,7 @@ while juego_activo:
 </li>
 </ul>
 <hr>
-## 🧭 Diagrama de Estados (Mermaid.js)
+<h1>🧭 Diagrama de Estados (Mermaid.js)
 
 ```mermaid
 stateDiagram-v2
