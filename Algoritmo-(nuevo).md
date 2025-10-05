@@ -17,7 +17,7 @@ Espacio | O(n·m) — donde n es el número de estados y m el número de transic
 
 
 <hr>
-<h3>💡 Justificación</h3>
+<h2>💡 Justificación</h2>
 <p>El AFD permite <strong>controlar estados y transiciones de forma simple, eficiente y determinista</strong>, asegurando comportamientos <strong>coherentes y predecibles</strong> dentro del juego.</p>
 <hr>
 <h2>💻 Pseudocódigo</h2>
@@ -56,7 +56,7 @@ while juego_activo:
 </code></pre>
 <hr>
 <h2>🔄 Entradas y Salidas</h2>
-<p><strong>Entradas</strong></p>
+<p><strong>Entradas:</strong></p>
 <ul>
 <li>
 <p>Generación aleatoria de ataque</p>
@@ -71,7 +71,7 @@ while juego_activo:
 <p>Impacto del jugador</p>
 </li>
 </ul>
-<p><strong>Salidas</strong></p>
+<p><strong>Salidas:</strong></p>
 <ul>
 <li>
 <p>Cambio de estado del enemigo:</p>
@@ -86,25 +86,24 @@ while juego_activo:
 </li>
 </ul>
 <hr>
-<h1>🧭 Diagrama de Estados (Mermaid.js)
-
-```mermaid
-stateDiagram-v2
-    [*] --> FORMACION
-    FORMACION --> ATACANDO: probabilidad_aleatoria > 0.95
-    ATACANDO --> REGRESANDO: recorrido_completado
-    REGRESANDO --> FORMACION: posicion_inicial_alcanzada
+<h2>🧭 Diagrama de Estados (Mermaid.js)</h2>
+<pre><code class="language-mermaid">stateDiagram-v2
+    [*] --&gt; FORMACION
+    FORMACION --&gt; ATACANDO: probabilidad_aleatoria &gt; 0.95
+    ATACANDO --&gt; REGRESANDO: recorrido_completado
+    REGRESANDO --&gt; FORMACION: posicion_inicial_alcanzada
 
     %% Evento de muerte del enemigo
-    FORMACION --> MUERTO: impacto_jugador
-    ATACANDO --> MUERTO: impacto_jugador
-    REGRESANDO --> MUERTO: impacto_jugador
+    FORMACION --&gt; MUERTO: impacto_jugador
+    ATACANDO --&gt; MUERTO: impacto_jugador
+    REGRESANDO --&gt; MUERTO: impacto_jugador
 
-    MUERTO --> [*]: eliminado_del_juego
-
+    MUERTO --&gt; [*]: eliminado_del_juego
 </code></pre>
 <hr>
 <h2>✅ Conclusión</h2>
 <p>El <strong>Autómata Finito Determinista (AFD)</strong> estructura el comportamiento de los enemigos de manera <strong>controlada, eficiente y predecible</strong>.<br>
 Gracias a su naturaleza determinista, <strong>evita comportamientos aleatorios</strong> y mejora la <strong>coherencia del sistema</strong>, fortaleciendo la jugabilidad y estabilidad del videojuego.</p>
 <hr>
+</body>
+</html>
