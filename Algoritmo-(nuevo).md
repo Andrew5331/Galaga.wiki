@@ -1,14 +1,3 @@
-Perfecto 🔧 Entiendo el problema:
-el **diagrama Mermaid.js no se renderiza** en GitHub cuando lo incrustas dentro de etiquetas HTML puras (`<html>...</html>`), porque **GitHub solo interpreta Mermaid dentro del formato Markdown**, **no dentro de bloques `<code>` ni HTML**.
-
-Aquí tienes **la corrección exacta** para que el diagrama **sí se vea correctamente en GitHub** (ya que GitHub soporta Mermaid directamente desde 2022, pero solo en Markdown, no en HTML).
-
----
-
-### ✅ Versión corregida y funcional para GitHub Wiki
-
-Copia **todo este código** directamente:
-
 ````markdown
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
@@ -150,10 +139,6 @@ stateDiagram-v2
 
 El **Autómata Finito Determinista (AFD)** permite representar de forma estructurada el comportamiento de los enemigos en *GALAGA*, brindando una IA controlada, coherente y sin aleatoriedad caótica.
 Este enfoque mejora la jugabilidad, la previsibilidad de los ataques y la estabilidad general del sistema.
-
----
-
-```
 
 ---
 
