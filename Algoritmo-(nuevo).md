@@ -101,6 +101,7 @@ while juego_activo:
     MUERTO --&gt; [*]: eliminado_del_juego
 </code></pre>
 <hr>
+<h1>
 <h2>✅ Conclusión</h2>
 <p>El <strong>Autómata Finito Determinista (AFD)</strong> estructura el comportamiento de los enemigos de manera <strong>controlada, eficiente y predecible</strong>.<br>
 Gracias a su naturaleza determinista, <strong>evita comportamientos aleatorios</strong> y mejora la <strong>coherencia del sistema</strong>, fortaleciendo la jugabilidad y estabilidad del videojuego.</p>
