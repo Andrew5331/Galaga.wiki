@@ -62,7 +62,7 @@ while juego_activo:
         eliminar_enemigo()
         break
 ---
-
+---
 ## 🧭 Diagrama de Estados (Mermaid.js)
 
 ```mermaid
