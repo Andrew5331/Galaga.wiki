@@ -1,73 +1,33 @@
-🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
-⚙️ Contexto: ¿Qué es el algoritmo?
+<html>
+<body>
+<hr>
+<h1>🧩 Algoritmo Central: Autómata Finito Determinista (AFD)</h1>
+<hr>
+<h2>⚙️ Contexto: ¿Qué es el algoritmo?</h2>
+<p><strong>Nombre:</strong> Autómata Finito Determinista (AFD)</p>
+<p>Un <strong>autómata finito</strong> es un modelo matemático usado en computación para representar sistemas que cambian de estado según entradas o eventos.<br>
+En el videojuego <strong>GALAGA</strong>, este algoritmo <strong>controla el comportamiento de los enemigos (naves alienígenas)</strong>, gestionando sus transiciones entre los estados de <strong>Formación</strong>, <strong>Atacando</strong>, <strong>Regresando</strong> y <strong>Muerto</strong>, evitando comportamientos aleatorios descontrolados.</p>
+<hr>
+<h2>🧮 Complejidad</h2>
 
-Nombre: Autómata Finito Determinista (AFD)
+Tipo | Descripción
+-- | --
+Tiempo | O(1) — Evaluación constante de transiciones
+Espacio | O(n·m) — donde n es el número de estados y m el número de transiciones posibles
 
-Un autómata finito es un modelo matemático usado en computación para representar sistemas que cambian de estado según entradas o eventos.
-En el videojuego GALAGA, este algoritmo controla el comportamiento de los enemigos (naves alienígenas), gestionando sus transiciones entre los estados de Formación, Atacando, Regresando y Muerto, evitando comportamientos aleatorios descontrolados.
 
-🧮 Complejidad
-
-Tiempo: O(1) → evaluación constante de transiciones
-
-Espacio: O(n·m)
-
-n = número de estados
-
-m = número de transiciones posibles
-
-🧠 Clasificación y Utilidad
-
-Tipo de algoritmo: Máquina de estados finitos / Control por estados
-
-Naturaleza: Cualitativo (define reglas lógicas, no cálculos numéricos)
-
-Dominio teórico: Teoría de autómatas
-
-Aplicación: Computacional (IA en videojuegos, sistemas dinámicos, robots)
-
-Utilidad general:
-El AFD sirve para modelar sistemas con comportamiento dinámico, donde las acciones dependen del estado actual y de eventos externos.
-
-Ejemplos:
-IA de enemigos, flujos de pantallas, control de robots o sistemas de autenticación.
-
-🎮 Aplicación en el Proyecto
-Recordatorio del Proyecto 1
-
-El proyecto GALAGA busca modelar un sistema interactivo con estructuras de datos para representar entidades del juego (enemigos, disparos, jugador).
-En este corte se integra un algoritmo central que define la lógica de comportamiento de los enemigos mediante un AFD.
-
-🔁 Descripción de Estados
-
-Formación: Los enemigos se mueven lateralmente (izquierda a derecha).
-
-Transición: Puede pasar a Atacando de forma aleatoria.
-
-Atacando: El enemigo desciende, dispara y realiza un recorrido de ataque.
-
-Transición: Pasa a Regresando al finalizar el recorrido.
-
-Regresando: El enemigo asciende hacia su posición inicial.
-
-Transición: Vuelve a Formación al llegar a su punto de inicio.
-
-Muerto: El enemigo es impactado por el jugador.
-
-Transición: Eliminado del juego o removido de la lista activa.
-
-💡 Justificación
-
-El AFD permite controlar estados y transiciones de forma simple, eficiente y determinista, asegurando comportamientos coherentes y predecibles dentro del juego.
-
-💻 Pseudocódigo
-Estado = "FORMACION"
+<hr>
+<h3>💡 Justificación</h3>
+<p>El AFD permite <strong>controlar estados y transiciones de forma simple, eficiente y determinista</strong>, asegurando comportamientos <strong>coherentes y predecibles</strong> dentro del juego.</p>
+<hr>
+<h2>💻 Pseudocódigo</h2>
+<pre><code class="language-python">Estado = "FORMACION"
 
 while juego_activo:
     # Estado: Formacion
     if Estado == "FORMACION":
         mover_enemigo_lateralmente()
-        if probabilidad_aleatoria() > 0.95:
+        if probabilidad_aleatoria() &gt; 0.95:
             Estado = "ATACANDO"
         elif impacto_jugador():
             Estado = "MUERTO"
@@ -93,42 +53,55 @@ while juego_activo:
         reproducir_animacion_explosion()
         eliminar_enemigo()
         break
-
-🔄 Entradas y Salidas
-
-Entradas:
-
-Generación aleatoria de ataque
-
-Fin del recorrido
-
-Retorno a la posición inicial
-
-Impacto del jugador
-
-Salidas:
-
-Cambio de estado del enemigo:
-
-Formación → Atacando → Regresando → Formación
-
-Cualquier estado → Muerto
-
-🧭 Diagrama de Estados (Mermaid.js)
-stateDiagram-v2
-    [*] --> FORMACION
-    FORMACION --> ATACANDO: probabilidad_aleatoria > 0.95
-    ATACANDO --> REGRESANDO: recorrido_completado
-    REGRESANDO --> FORMACION: posicion_inicial_alcanzada
+</code></pre>
+<hr>
+<h2>🔄 Entradas y Salidas</h2>
+<p><strong>Entradas</strong></p>
+<ul>
+<li>
+<p>Generación aleatoria de ataque</p>
+</li>
+<li>
+<p>Fin del recorrido</p>
+</li>
+<li>
+<p>Retorno a la posición inicial</p>
+</li>
+<li>
+<p>Impacto del jugador</p>
+</li>
+</ul>
+<p><strong>Salidas</strong></p>
+<ul>
+<li>
+<p>Cambio de estado del enemigo:</p>
+<ul>
+<li>
+<p><code inline="">Formación → Atacando → Regresando → Formación</code></p>
+</li>
+<li>
+<p><code inline="">Cualquier estado → Muerto</code></p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>🧭 Diagrama de Estados (Mermaid.js)</h2>
+<pre><code class="language-mermaid">stateDiagram-v2
+    [*] --&gt; FORMACION
+    FORMACION --&gt; ATACANDO: probabilidad_aleatoria &gt; 0.95
+    ATACANDO --&gt; REGRESANDO: recorrido_completado
+    REGRESANDO --&gt; FORMACION: posicion_inicial_alcanzada
 
     %% Evento de muerte del enemigo
-    FORMACION --> MUERTO: impacto_jugador
-    ATACANDO --> MUERTO: impacto_jugador
-    REGRESANDO --> MUERTO: impacto_jugador
+    FORMACION --&gt; MUERTO: impacto_jugador
+    ATACANDO --&gt; MUERTO: impacto_jugador
+    REGRESANDO --&gt; MUERTO: impacto_jugador
 
-    MUERTO --> [*]: eliminado_del_juego
-
-✅ Conclusión
-
-El Autómata Finito Determinista (AFD) estructura el comportamiento de los enemigos de manera controlada, eficiente y predecible.
-Gracias a su naturaleza determinista, evita comportamientos aleatorios y mejora la coherencia del sistema, fortaleciendo la jugabilidad y estabilidad del videojuego.
+    MUERTO --&gt; [*]: eliminado_del_juego
+</code></pre>
+<hr>
+<h2>✅ Conclusión</h2>
+<p>El <strong>Autómata Finito Determinista (AFD)</strong> estructura el comportamiento de los enemigos de manera <strong>controlada, eficiente y predecible</strong>.<br>
+Gracias a su naturaleza determinista, <strong>evita comportamientos aleatorios</strong> y mejora la <strong>coherencia del sistema</strong>, fortaleciendo la jugabilidad y estabilidad del videojuego.</p>
+<hr>
