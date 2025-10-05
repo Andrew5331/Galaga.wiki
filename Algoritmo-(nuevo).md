@@ -1,4 +1,5 @@
 
+````markdown
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
 ---
@@ -117,7 +118,7 @@ while juego_activo:
 
 ## 🧩 Diagrama de Estados (Mermaid.js)
 
-````mermaid
+```mermaid
 stateDiagram-v2
     [*] --> FORMACION
 
@@ -141,5 +142,6 @@ El **Autómata Finito Determinista (AFD)** permite representar de forma estructu
 Este enfoque mejora la jugabilidad, la previsibilidad de los ataques y la estabilidad general del sistema.
 
 ---
+
 
 
