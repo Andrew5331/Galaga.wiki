@@ -1,4 +1,4 @@
-````markdown
+
 # 🧩 Algoritmo Central: Autómata Finito Determinista (AFD)
 
 ---
@@ -116,7 +116,7 @@ while juego_activo:
 ---
 
 ## 🧩 Diagrama de Estados (Mermaid.js)
-
+````markdown
 ```mermaid
 stateDiagram-v2
     [*] --> FORMACION
